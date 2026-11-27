@@ -2,7 +2,7 @@
 
 사람 손과 로봇 손이 함께 그릇을 받치는 조립형 3D 프린트 스탠드입니다. 최신 버전은 양쪽 손목을 들어 돌려 분리할 수 있도록 안쪽에 잠금 구조를 넣었습니다.
 
-[최신 STL 8개 및 FreeCAD 파일](../../releases/tag/v1.0.0) · [전체 릴리스](../../releases)
+[최신 STL 8개 및 FreeCAD 파일](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v1.0.0) · [전체 릴리스](https://github.com/mk0000001/human-robot-bowl-stand/releases)
 
 ### v1.0.0 조립과 분리
 
@@ -26,20 +26,20 @@
 
 | 릴리스 | 버전 | STL 수 | 변경 내용 |
 |---|---|---:|---|
-| [v1.0.0](../../releases/tag/v1.0.0) | Concealed wrist locks | 8 | 양쪽 손목에 내장된 2중 회전 잠금식 조립 구조. |
-| [v0.13.0](../../releases/tag/v0.13.0) | H2C assembly-checked prototype | 8 | H2C 출력 준비 시점의 조립 간섭을 확인한 이전 프로토타입. |
-| [v0.12.0](../../releases/tag/v0.12.0) | Mechanical palm | 8 | 로봇 손바닥 외형을 기계식으로 다듬은 버전. |
-| [v0.11.0](../../releases/tag/v0.11.0) | Closed wrist socket | 8 | 손목 소켓을 닫힌 외형으로 정리한 버전. |
-| [v0.10.0](../../releases/tag/v0.10.0) | Mechanical wrist | 8 | 로봇 손목 외형을 기계식으로 다듬은 버전. |
-| [v0.9.0](../../releases/tag/v0.9.0) | Rounded robot wrist | 8 | 로봇 손목 주변을 둥글게 다듬은 버전. |
-| [v0.8.0](../../releases/tag/v0.8.0) | Anatomical robot hand | 8 | 사람 손에 가까운 형태의 로봇 손 버전. |
-| [v0.7.0](../../releases/tag/v0.7.0) | Photo-reference robot hand | 8 | 참고 사진을 바탕으로 새로 모델링한 로봇 손 버전. |
-| [v0.6.0](../../releases/tag/v0.6.0) | Atlas GR2 source-hand alternate | 8 | Atlas GR2 소스 손을 사용한 별도 대안 설계. 동봉된 출처 및 라이선스 기록은 해당 손 소스에 적용됩니다. |
-| [v0.5.0](../../releases/tag/v0.5.0) | Print-friendly robot hand | 8 | 로봇 손의 출력성을 고려한 이전 형상. |
-| [v0.4.0](../../releases/tag/v0.4.0) | Compact palm pads | 8 | 손바닥에 맞는 소형 받침 패드 버전. |
-| [v0.3.0](../../releases/tag/v0.3.0) | Atlas-style hardware-free stand | 8 | 외부 아크릴 봉을 없앤 8부품 Atlas 스타일 조립형. |
-| [v0.2.0](../../releases/tag/v0.2.0) | Bowl saddle pads | 2 | 원본 조립용 받침 패드 2개 추가. 전체 출력 세트는 v0.1.0을 함께 사용합니다. |
-| [v0.1.0](../../releases/tag/v0.1.0) | Original STL assembly | 6 | 원본 형상을 사용한 6부품 아크릴 봉 조립형. |
+| [v1.0.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v1.0.0) | Concealed wrist locks | 8 | 양쪽 손목에 내장된 2중 회전 잠금식 조립 구조. |
+| [v0.13.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.13.0) | H2C assembly-checked prototype | 8 | H2C 출력 준비 시점의 조립 간섭을 확인한 이전 프로토타입. |
+| [v0.12.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.12.0) | Mechanical palm | 8 | 로봇 손바닥 외형을 기계식으로 다듬은 버전. |
+| [v0.11.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.11.0) | Closed wrist socket | 8 | 손목 소켓을 닫힌 외형으로 정리한 버전. |
+| [v0.10.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.10.0) | Mechanical wrist | 8 | 로봇 손목 외형을 기계식으로 다듬은 버전. |
+| [v0.9.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.9.0) | Rounded robot wrist | 8 | 로봇 손목 주변을 둥글게 다듬은 버전. |
+| [v0.8.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.8.0) | Anatomical robot hand | 8 | 사람 손에 가까운 형태의 로봇 손 버전. |
+| [v0.7.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.7.0) | Photo-reference robot hand | 8 | 참고 사진을 바탕으로 새로 모델링한 로봇 손 버전. |
+| [v0.6.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.6.0) | Atlas GR2 source-hand alternate | 8 | Atlas GR2 소스 손을 사용한 별도 대안 설계. 동봉된 출처 및 라이선스 기록은 해당 손 소스에 적용됩니다. |
+| [v0.5.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.5.0) | Print-friendly robot hand | 8 | 로봇 손의 출력성을 고려한 이전 형상. |
+| [v0.4.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.4.0) | Compact palm pads | 8 | 손바닥에 맞는 소형 받침 패드 버전. |
+| [v0.3.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.3.0) | Atlas-style hardware-free stand | 8 | 외부 아크릴 봉을 없앤 8부품 Atlas 스타일 조립형. |
+| [v0.2.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.2.0) | Bowl saddle pads | 2 | 원본 조립용 받침 패드 2개 추가. 전체 출력 세트는 v0.1.0을 함께 사용합니다. |
+| [v0.1.0](https://github.com/mk0000001/human-robot-bowl-stand/releases/tag/v0.1.0) | Original STL assembly | 6 | 원본 형상을 사용한 6부품 아크릴 봉 조립형. |
 
 v0.x는 이전 프로토타입 및 대안 설계의 보관본입니다. v0.2.0은 패드 2개를 추가하는 보충 파일입니다.
 
